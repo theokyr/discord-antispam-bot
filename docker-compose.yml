@@ -1,0 +1,30 @@
+services:
+  antiscam-bot:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    read_only: true
+    tmpfs:
+      - /tmp
+    volumes:
+      - antiscam-data:/data
+      - antiscam-logs:/logs
+      - antiscam-models:/models
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    healthcheck:
+      test: ["CMD", "python", "-m", "antiscam_bot.cli", "health"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  antiscam-data:
+  antiscam-logs:
+  antiscam-models:

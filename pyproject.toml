@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "discord-antiscam-bot"
+version = "0.1.0"
+description = "Mrs. Beats, a cautious Discord moderator for crypto-scam image spam"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "discord.py==2.5.2",
+  "Pillow==11.1.0",
+  "imagehash==4.3.1",
+  "pyzbar==0.1.9",
+]
+
+[project.optional-dependencies]
+ocr = [
+  "paddleocr==2.9.1",
+  "paddlepaddle==2.6.2",
+]
+dev = [
+  "pytest>=8.2,<9",
+  "pytest-asyncio>=1,<2",
+  "ruff>=0.8,<1",
+]
+
+[project.scripts]
+antiscam-analyze = "antiscam_bot.cli:main"
+antiscam-bot = "antiscam_bot.discord_app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+markers = [
+  "performance: local performance guardrails for hot-path detectors",
+  "real_ocr: manual PaddleOCR smoke tests that require optional OCR dependencies",
+]

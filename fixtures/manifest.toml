@@ -1,0 +1,246 @@
+schema_version = 1
+
+[[fixtures]]
+id = "source-bleepingcomputer-elon-twitter"
+label = "source"
+source_page_url = "https://www.bleepingcomputer.com/news/security/verified-twitter-accounts-hacked-in-580k-elon-musk-crypto-scam/"
+notes = "Source page for Elon/Tesla scam screenshots to curate in Task 12."
+
+[[fixtures]]
+id = "source-akamai-elon-telegram"
+label = "source"
+source_page_url = "https://www.akamai.com/blog/security-research/crypto-giveaway-scams-are-still-successful"
+notes = "Source page for Elon crypto giveaway screenshots to curate in Task 12."
+
+[[fixtures]]
+id = "source-malwaretips-mrbeast"
+label = "source"
+source_page_url = "https://malwaretips.com/blogs/mrbeast-promo-code-crypto-giveaway-scam/"
+notes = "Source page for MrBeast promo-code scam screenshots to curate in Task 12."
+
+[[fixtures]]
+id = "source-pcrisk-tesla"
+label = "source"
+source_page_url = "https://www.pcrisk.com/removal-guides/23319-tesla-giveaway-scam"
+notes = "Source page for Tesla giveaway scam screenshots to curate in Task 12."
+
+[[fixtures]]
+id = "scam-bleepingcomputer-elon-tesla-giveaway-001"
+label = "scam"
+path = "fixtures/images/scam/bleepingcomputer-elon-tesla-giveaway-001.jpg"
+source_page_url = "https://www.bleepingcomputer.com/news/security/verified-twitter-accounts-hacked-in-580k-elon-musk-crypto-scam/"
+direct_asset_url = "https://www.bleepstatic.com/images/news/scams/cryptocurrency/verified-twitter/giveaway-scam.jpg"
+capture_date = "2026-07-05"
+capture_method = "downloaded_public_source_page"
+provenance_notes = "public source screenshot; scam wallet/address and giveaway terms intentionally retained as detector evidence"
+redaction_reviewed = true
+sha256 = "693faf6ccedd46ea6b616a605a97abaef3959624d28f0f9899fbec36293b28f4"
+phash = "8161565eada55e5a"
+dhash = "cc90c2cbd3f0f4f8"
+ahash = "0060616319183e3c"
+expected_reasons = ["exact_fixture_match", "ocr_crypto_giveaway"]
+expected_action = "ban_delete_log"
+
+[[fixtures]]
+id = "scam-malwaretips-mrbeast-beastmex-001"
+label = "scam"
+path = "fixtures/images/scam/malwaretips-mrbeast-beastmex-001.jpg"
+source_page_url = "https://malwaretips.com/blogs/mrbeast-promo-code-crypto-giveaway-scam/"
+direct_asset_url = "https://malwaretips.com/blogs/wp-content/uploads/2023/10/Beastmex.jpg"
+capture_date = "2026-07-05"
+capture_method = "downloaded_public_source_page"
+provenance_notes = "public source screenshot; fake exchange branding retained as detector evidence"
+redaction_reviewed = true
+sha256 = "f72ef567841755194b8ae3fd935a64f7ebc333ad3fc2b0b7d399dc35e3d516e1"
+phash = "80f4fae9ccc0b6b4"
+dhash = "032dfcf4f6dadb39"
+ahash = "ff00067e1b0f6801"
+expected_reasons = ["exact_fixture_match", "ocr_brand_impersonation"]
+expected_action = "ban_delete_log"
+
+[[fixtures]]
+id = "scam-pcrisk-tesla-btc-giveaway-001"
+label = "scam"
+path = "fixtures/images/scam/pcrisk-tesla-btc-giveaway-001.jpg"
+source_page_url = "https://www.pcrisk.com/removal-guides/23319-tesla-giveaway-scam"
+direct_asset_url = "https://www.pcrisk.com/images/stories/screenshots202203/tesla-giveaway-scam-5k-btc-fake-giveaway.jpg"
+capture_date = "2026-07-05"
+capture_method = "downloaded_public_source_page"
+provenance_notes = "public source screenshot; wallet/QR/giveaway terms intentionally retained as detector evidence"
+redaction_reviewed = true
+sha256 = "85f5e5a7678880d91d1a116ca288a92b319363c234a9ff8c6be2bf014ff57184"
+phash = "9291e9eb96e4e183"
+dhash = "d4b89cccecc9d5cd"
+ahash = "ff0c0f0e0e000000"
+expected_reasons = ["exact_fixture_match", "ocr_crypto_giveaway"]
+expected_action = "ban_delete_log"
+
+[[fixtures]]
+id = "benign-server-rules-001"
+label = "benign"
+path = "fixtures/images/benign/server-rules-001.png"
+source_page_url = "generated://local/benign"
+direct_asset_url = "generated://fixtures/images/benign/server-rules-001.png"
+capture_date = "2026-07-05"
+capture_method = "generated_pillow"
+provenance_notes = "plain text screenshot about server rules"
+redaction_reviewed = true
+sha256 = "4ef030bd862703b3d75f373f70992b2485090398861533811debe2520c47c555"
+phash = "870770f07e1f70f0"
+dhash = "80c0404040808080"
+ahash = "003e3e3e3e7e7e00"
+expected_reasons = ["none"]
+expected_action = "none"
+
+[[fixtures]]
+id = "benign-meme-no-crypto-001"
+label = "benign"
+path = "fixtures/images/benign/meme-no-crypto-001.png"
+source_page_url = "generated://local/benign"
+direct_asset_url = "generated://fixtures/images/benign/meme-no-crypto-001.png"
+capture_date = "2026-07-05"
+capture_method = "generated_pillow"
+provenance_notes = "meme-like image with no crypto terms"
+redaction_reviewed = true
+sha256 = "be45da47529881766c9e9bbf1497b87687980b3d588f4a0a836dba3acecba8a3"
+phash = "870f78f878e170f0"
+dhash = "4060c040c0808080"
+ahash = "3e3f3f3f7fffff7e"
+expected_reasons = ["none"]
+expected_action = "none"
+
+[[fixtures]]
+id = "benign-crypto-discussion-001"
+label = "benign"
+path = "fixtures/images/benign/crypto-discussion-001.png"
+source_page_url = "generated://local/benign"
+direct_asset_url = "generated://fixtures/images/benign/crypto-discussion-001.png"
+capture_date = "2026-07-05"
+capture_method = "generated_pillow"
+provenance_notes = "legitimate crypto discussion without giveaway terms"
+redaction_reviewed = true
+sha256 = "6a8b9e8ca2512382f38c441ec6c209b19a71f54e8fb397f29c3b49e6cf298a8a"
+phash = "870f70f07cf870f0"
+dhash = "4040404040808080"
+ahash = "7e3f3f3f7fffff7e"
+expected_reasons = ["none"]
+expected_action = "none"
+
+[[fixtures]]
+id = "benign-giveaway-no-crypto-001"
+label = "benign"
+path = "fixtures/images/benign/giveaway-no-crypto-001.png"
+source_page_url = "generated://local/benign"
+direct_asset_url = "generated://fixtures/images/benign/giveaway-no-crypto-001.png"
+capture_date = "2026-07-05"
+capture_method = "generated_pillow"
+provenance_notes = "giveaway-like message with no crypto, URL, QR, or impersonation"
+redaction_reviewed = true
+sha256 = "d79feb8b328e1345adcee2191f33b8ca5df277e7049871348f6229624c93be91"
+phash = "870f70f0707c78f8"
+dhash = "40406040c0808080"
+ahash = "3e3f3f3f7fffff7e"
+expected_reasons = ["none"]
+expected_action = "none"
+
+[[fixtures]]
+id = "benign-noisy-ui-001"
+label = "benign"
+path = "fixtures/images/benign/noisy-ui-001.png"
+source_page_url = "generated://local/benign"
+direct_asset_url = "generated://fixtures/images/benign/noisy-ui-001.png"
+capture_date = "2026-07-05"
+capture_method = "generated_pillow"
+provenance_notes = "noisy screenshot with unrelated UI text"
+redaction_reviewed = true
+sha256 = "ed1b4d7f70007fd0b920135987af3f8d4a2ca98f27507997dee043341da9ec7c"
+phash = "870f7cf870e170f0"
+dhash = "40604040c0808080"
+ahash = "3e3f3f3f7fffff7e"
+expected_reasons = ["none"]
+expected_action = "none"
+
+[[fixtures]]
+id = "benign-qr-example-001"
+label = "benign"
+path = "fixtures/images/benign/qr-example-001.png"
+source_page_url = "generated://local/benign"
+direct_asset_url = "generated://fixtures/images/benign/qr-example-001.png"
+capture_date = "2026-07-05"
+capture_method = "generated_pillow"
+provenance_notes = "QR code pointing to https://example.com"
+redaction_reviewed = true
+sha256 = "9d8f283efa7439d86a1c1f06b795fc8266095a552893eaa680cfd38181bb6b09"
+phash = "9e1ee1e11ce1e331"
+dhash = "3078787834300000"
+ahash = "1f1f1f1f1fffffff"
+expected_reasons = ["none"]
+expected_action = "none"
+
+[[fixtures]]
+id = "benign-mrbeast-no-crypto-001"
+label = "benign"
+path = "fixtures/images/benign/mrbeast-no-crypto-001.png"
+source_page_url = "generated://local/benign"
+direct_asset_url = "generated://fixtures/images/benign/mrbeast-no-crypto-001.png"
+capture_date = "2026-07-05"
+capture_method = "generated_pillow"
+provenance_notes = "image mentioning MrBeast without crypto"
+redaction_reviewed = true
+sha256 = "6b80ed2a23292017e828d5d926b68592f3be42c73e58944b48ceca462071c0af"
+phash = "870f78f070f078f8"
+dhash = "40406040c0808080"
+ahash = "3e3f3f3f7fffff7e"
+expected_reasons = ["none"]
+expected_action = "none"
+
+[[fixtures]]
+id = "benign-tesla-no-giveaway-001"
+label = "benign"
+path = "fixtures/images/benign/tesla-no-giveaway-001.png"
+source_page_url = "generated://local/benign"
+direct_asset_url = "generated://fixtures/images/benign/tesla-no-giveaway-001.png"
+capture_date = "2026-07-05"
+capture_method = "generated_pillow"
+provenance_notes = "image mentioning Tesla without giveaway language"
+redaction_reviewed = true
+sha256 = "f46256853cc19f8c300489ecda97854aef0f21981616cddfb034ccc3453b4def"
+phash = "870f70f0703f78f0"
+dhash = "4040604040808080"
+ahash = "3e3f3f3f7fffff7e"
+expected_reasons = ["none"]
+expected_action = "none"
+
+[[fixtures]]
+id = "benign-btc-price-discussion-001"
+label = "benign"
+path = "fixtures/images/benign/btc-price-discussion-001.png"
+source_page_url = "generated://local/benign"
+direct_asset_url = "generated://fixtures/images/benign/btc-price-discussion-001.png"
+capture_date = "2026-07-05"
+capture_method = "generated_pillow"
+provenance_notes = "image mentioning BTC price discussion without doubled-return language"
+redaction_reviewed = true
+sha256 = "661dd2f9abf0e0ba7ef31d4dfdc0b51d349e0a6c4580a07d8adecda62a1c457b"
+phash = "eb95946a189d6794"
+dhash = "c2c4dad383cb8798"
+ahash = "7ffffff9e1e1e1ff"
+expected_reasons = ["none"]
+expected_action = "none"
+
+[[fixtures]]
+id = "benign-blank-low-info-001"
+label = "benign"
+path = "fixtures/images/benign/blank-low-info-001.png"
+source_page_url = "generated://local/benign"
+direct_asset_url = "generated://fixtures/images/benign/blank-low-info-001.png"
+capture_date = "2026-07-05"
+capture_method = "generated_pillow"
+provenance_notes = "blank low-information image"
+redaction_reviewed = true
+sha256 = "48f27fb99db42b95dcc3d69038847fbe878cb60cf88aa43b035cef7afeeb2454"
+phash = "8000000000000000"
+dhash = "0000000000000000"
+ahash = "0000000000000000"
+expected_reasons = ["none"]
+expected_action = "none"

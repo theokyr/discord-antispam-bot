@@ -1,0 +1,44 @@
+[bot]
+default_mode = "log_only"
+production_guild_ids = []
+quarantine_allowed_guild_ids = []
+config_admin_user_ids = []
+config_admin_role_ids = []
+
+[channels]
+mod_log_channel_id = 0
+quarantine_channel_id = 0
+
+[scopes]
+trusted_role_ids = []
+ignored_channel_ids = []
+
+[thresholds]
+medium_score = 50
+high_score = 85
+max_phash_distance = 10
+max_orb_distance = 48
+
+[ocr]
+enabled = false
+
+[burst]
+enabled = true
+channel_count = 3
+window_seconds = 30
+max_hash_distance = 6
+
+[queue]
+max_size = 100
+max_global_workers = 2
+max_per_guild_workers = 1
+image_timeout_seconds = 10
+ocr_timeout_seconds = 20
+
+[limits]
+max_image_bytes = 8388608
+max_image_pixels = 12000000
+
+[retention]
+low_medium_days = 30
+action_days = 180
